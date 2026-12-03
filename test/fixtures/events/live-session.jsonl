@@ -1,0 +1,5 @@
+{"t":"typed","at":12600,"text":"typed prompt"}
+{"t":"tool","at":15263,"tool":"Bash","input":{},"outcome":{"result":{}}}
+{"t":"tool","at":16545,"tool":"Bash","input":{},"outcome":{"result":{},"returnCodeInterpretation":"No matches found"}}
+{"t":"tool","at":18224,"tool":"Bash","input":{},"outcome":{"isError":true,"text":"Exit code 2\n"}}
+{"t":"seal","at":61839}

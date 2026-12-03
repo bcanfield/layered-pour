@@ -1,0 +1,231 @@
+{"i":0,"layers":[["edit",3],["read",64],["edit",52],["fail",14]],"archetype":"murky"}
+{"i":1,"layers":[["read",2]],"archetype":"splash"}
+{"i":2,"layers":[["read",19],["read",37],["read",22],["read",14],["read",31],["edit",14],["edit",5],["read",24],["edit",14],["read",9],["talk",0],["run",14]],"archetype":"sunrise"}
+{"i":3,"layers":[["talk",0],["read",10]],"archetype":"shooter"}
+{"i":4,"layers":[["read",116],["read",204],["read",127],["edit",271],["edit",160],["edit",193],["edit",125],["edit",195],["edit",165],["edit",241],["edit",200],["read",171],["read",283],["edit",256],["edit",212],["edit",212],["read",238],["edit",276],["read",307],["edit",311],["edit",217],["edit",253],["edit",180],["edit",179],["edit",152],["edit",73],["edit",61],["edit",47],["edit",24],["edit",54],["edit",54],["edit",40],["edit",16],["edit",53],["edit",58],["edit",28],["edit",24],["edit",11],["edit",17]],"archetype":"long pour"}
+{"i":5,"layers":[["read",60],["read",5],["edit",16],["read",30],["read",10],["read",44],["read",18],["read",20],["read",16],["edit",8],["read",23],["read",3],["fail",1],["read",5],["read",32],["run",17],["run",18],["run",5],["read",46],["read",24],["read",16],["edit",17],["fail",18]],"archetype":"long pour"}
+{"i":6,"layers":[["edit",11],["talk",0],["talk",0]],"archetype":"neat"}
+{"i":7,"layers":[["talk",0],["talk",0],["edit",4],["edit",2],["edit",2],["edit",1],["edit",5]],"archetype":"highball"}
+{"i":8,"layers":[["read",28],["edit",13],["edit",12],["run",7],["run",5],["read",12],["run",9],["edit",11],["edit",11],["read",61],["read",4],["read",15],["read",11],["read",10],["read",10],["edit",1],["read",39],["read",14],["read",56],["read",11],["edit",2],["edit",44],["read",68],["edit",16],["edit",4]],"archetype":"black & tan"}
+{"i":9,"layers":[["talk",0],["edit",33],["read",58],["edit",90],["edit",34],["read",39],["read",28],["read",45],["read",40],["edit",14],["read",38],["read",29],["read",28],["read",32],["read",35],["read",24],["read",25],["edit",10],["read",37],["read",79],["read",24],["edit",21],["read",17],["read",21],["run",16],["read",20],["run",18],["read",17],["read",18],["read",18],["read",19],["read",34],["read",22],["read",21],["read",42],["read",16],["fail",4],["read",64],["edit",66],["read",27],["edit",39],["edit",41],["edit",42],["run",22],["fail",9],["edit",14],["edit",32],["fail",22],["run",8],["fail",4],["talk",0],["read",1],["run",4],["edit",1]],"archetype":"long pour"}
+{"i":10,"layers":[["talk",0],["read",5],["edit",1]],"archetype":"shooter"}
+{"i":11,"layers":[["talk",0],["read",5],["read",7],["fail",4]],"archetype":"murky"}
+{"i":12,"layers":[["talk",0],["read",25],["edit",5],["read",21],["read",11],["read",34],["edit",5],["read",21],["fail",23],["edit",9],["read",1],["edit",2]],"archetype":"murky"}
+{"i":13,"layers":[["talk",0],["run",20],["edit",2]],"archetype":"shooter"}
+{"i":14,"layers":[["read",33]],"archetype":"shooter"}
+{"i":15,"layers":[["talk",0]],"archetype":"neat"}
+{"i":16,"layers":[["talk",0]],"archetype":"neat"}
+{"i":17,"layers":[["talk",0],["read",7],["edit",2],["edit",3],["fail",3],["talk",0]],"archetype":"murky"}
+{"i":18,"layers":[["read",1]],"archetype":"splash"}
+{"i":19,"layers":[["talk",0],["read",2],["talk",0],["read",4]],"archetype":"shooter"}
+{"i":20,"layers":[["fail",3],["talk",0]],"archetype":"neat"}
+{"i":21,"layers":[["talk",0],["edit",7]],"archetype":"shooter"}
+{"i":22,"layers":[["read",5],["talk",0]],"archetype":"shooter"}
+{"i":23,"layers":[["talk",0],["read",6]],"archetype":"shooter"}
+{"i":24,"layers":[["talk",0],["read",51],["read",24],["edit",37],["edit",20],["edit",40],["read",41],["edit",49],["read",52],["read",52],["edit",39],["read",37],["edit",26],["edit",19],["read",50],["edit",33],["edit",1],["read",52],["read",61],["edit",43],["read",44],["read",41],["read",20],["read",47],["read",56],["run",29],["run",24],["edit",33],["run",12],["fail",13],["run",9],["read",10],["read",31],["fail",12],["read",41],["read",82],["fail",47],["read",32],["run",23],["edit",19],["read",26],["read",25],["run",58],["read",42],["read",53],["run",53],["run",29],["edit",36],["read",38],["edit",32],["edit",25],["run",15],["run",14],["run",10],["run",12],["run",18],["edit",7],["read",44],["read",13],["run",15],["run",2],["read",20],["edit",5],["edit",10],["run",5],["edit",11],["read",19],["edit",13],["read",10],["run",3],["run",2],["run",2],["run",2],["edit",4],["edit",3],["edit",1]],"archetype":"long pour"}
+{"i":25,"layers":[["talk",0],["read",33],["read",30],["fail",23],["edit",11],["edit",9],["fail",6],["edit",16],["read",34],["read",23],["fail",15],["edit",2],["read",5],["read",4],["talk",0],["read",26],["edit",13],["run",31],["read",34],["read",2],["read",12],["run",2],["read",29],["edit",1]],"archetype":"murky"}
+{"i":26,"layers":[["talk",0],["read",4],["edit",28],["run",24],["read",6],["run",21],["edit",11],["edit",10],["edit",16],["read",18],["read",18],["edit",6],["edit",10],["run",4],["edit",4],["edit",14],["fail",6],["edit",3]],"archetype":"pousse-café"}
+{"i":27,"layers":[["talk",0],["talk",0],["read",20],["run",2],["talk",0],["talk",0],["talk",0],["talk",0],["talk",0],["talk",0],["read",1],["talk",0],["read",28],["read",23],["read",2],["edit",5],["read",69],["edit",2],["talk",0],["edit",1],["read",1],["edit",2],["talk",0]],"archetype":"black & tan"}
+{"i":28,"layers":[["run",2],["talk",0],["talk",0],["talk",0],["talk",0],["read",1],["fail",1]],"archetype":"neat"}
+{"i":29,"layers":[["read",14],["read",145],["read",38],["run",14],["run",5],["read",24],["edit",6],["run",3],["read",21],["fail",7],["edit",3],["fail",4],["edit",3],["run",4],["edit",12],["read",41],["read",25],["read",2],["read",10],["read",2],["read",14],["run",4],["read",7],["read",1],["read",1],["read",12],["edit",2],["read",1],["edit",4],["edit",3],["edit",2],["edit",2]],"archetype":"pousse-café"}
+{"i":30,"layers":[["talk",0],["read",38],["fail",20],["fail",7],["edit",25],["edit",4],["edit",12]],"archetype":"murky"}
+{"i":31,"layers":[["talk",0],["read",30],["run",16],["run",10],["read",19],["fail",5],["run",3],["edit",24],["read",12],["read",9],["read",7],["talk",0],["read",8],["read",31],["read",25],["edit",5],["edit",6],["fail",4],["talk",0],["read",5]],"archetype":"murky"}
+{"i":32,"layers":[["run",2]],"archetype":"splash"}
+{"i":33,"layers":[["read",25],["read",1],["read",5],["read",23],["edit",34],["edit",24],["run",36],["edit",18],["read",24],["read",7],["edit",4],["read",1],["edit",4],["read",28],["read",17],["edit",12],["run",6],["edit",2]],"archetype":"black & tan"}
+{"i":34,"layers":[["read",92],["read",51],["read",83],["edit",28],["read",56],["read",38],["edit",13],["run",2],["read",79],["read",26],["read",21],["read",23],["edit",3],["fail",3],["edit",3],["talk",0],["read",36],["read",25],["edit",2],["read",9],["read",14],["read",2],["read",1],["run",1],["edit",3],["run",10],["talk",0],["edit",3],["read",1]],"archetype":"highball"}
+{"i":35,"layers":[["talk",0],["fail",3]],"archetype":"neat"}
+{"i":36,"layers":[["talk",0],["read",4],["read",2],["edit",4]],"archetype":"shooter"}
+{"i":37,"layers":[["read",13],["talk",0],["read",2],["talk",0],["read",1],["edit",3],["run",5],["edit",19],["read",3],["run",9],["run",3],["run",7],["run",2],["read",9],["fail",25],["read",25],["read",27],["run",19],["fail",6],["read",18],["edit",2],["fail",7],["edit",4],["fail",2],["edit",19],["read",33],["read",1],["read",6],["read",12],["read",17],["fail",24],["read",1],["read",5],["talk",0],["read",1],["run",2],["read",45],["read",13],["talk",0],["talk",0],["read",32],["edit",10],["run",17],["read",7],["edit",10],["fail",13],["read",20],["run",15],["edit",10],["edit",1],["read",1],["talk",0],["talk",0],["talk",0],["edit",2],["talk",0],["edit",1],["fail",6],["run",2],["talk",0],["read",2],["run",3],["fail",5],["talk",0],["talk",0],["edit",4],["run",1],["run",1],["read",7],["talk",0],["talk",0],["talk",0],["run",2],["talk",0],["talk",0],["read",53],["edit",22],["read",7],["edit",7],["read",1]],"archetype":"murky"}
+{"i":38,"layers":[["talk",0],["read",2],["talk",0],["edit",8],["edit",1],["edit",1],["run",9]],"archetype":"sunrise"}
+{"i":39,"layers":[["talk",0],["read",2],["talk",0],["run",3],["run",1],["run",8],["read",2],["run",8],["edit",2]],"archetype":"sunrise"}
+{"i":40,"layers":[["talk",0],["read",93],["read",98],["read",46],["read",48],["read",15],["read",74],["read",36],["edit",1],["read",57],["read",67],["run",10],["edit",2],["read",24],["read",15],["read",15],["edit",25],["read",15],["run",13],["read",19],["edit",6],["run",6],["read",15],["edit",8],["fail",1],["read",19],["edit",5],["read",21],["read",11],["edit",4],["read",1],["read",12],["edit",5],["read",11],["edit",1]],"archetype":"long pour"}
+{"i":41,"layers":[["fail",4],["read",15],["read",39],["read",8],["talk",0],["read",1],["read",18],["read",34],["run",3],["read",1],["edit",3]],"archetype":"murky"}
+{"i":42,"layers":[["read",4],["read",2],["talk",0],["talk",0],["edit",2],["run",2],["edit",4]],"archetype":"sunrise"}
+{"i":43,"layers":[["talk",0],["read",1]],"archetype":"neat"}
+{"i":44,"layers":[["edit",4],["read",5]],"archetype":"shooter"}
+{"i":45,"layers":[["talk",0],["read",36],["run",5],["read",22],["read",17],["edit",28],["edit",28],["read",21],["read",32],["read",50],["read",24],["read",7],["edit",2],["read",1],["edit",1],["edit",2],["run",6],["edit",2],["read",1],["edit",2],["read",1],["edit",3],["read",1],["read",1],["read",1],["read",1],["read",1],["edit",2],["read",2],["read",3],["read",4],["read",1],["run",2],["run",9],["edit",2],["read",32],["read",2]],"archetype":"long pour"}
+{"i":46,"layers":[["talk",0],["read",14]],"archetype":"shooter"}
+{"i":47,"layers":[["talk",0],["read",45],["edit",18],["edit",13],["read",9],["read",19],["edit",11],["read",8],["edit",36],["read",22],["edit",4],["read",19],["read",42],["read",24],["edit",14],["read",22],["edit",6],["talk",0],["edit",1],["edit",2],["run",6],["talk",0]],"archetype":"black & tan"}
+{"i":48,"layers":[["talk",0],["read",54],["edit",47],["read",35],["read",38],["read",39],["read",38],["read",40],["read",26],["read",18],["fail",31],["edit",26],["edit",18],["edit",27],["edit",12],["read",49],["edit",30],["read",24],["read",66],["edit",46],["edit",54],["read",32],["edit",25],["read",14],["edit",7],["edit",32],["edit",1],["edit",1],["talk",0],["run",65],["run",33],["edit",17],["edit",31],["run",18],["read",14],["edit",20],["read",3],["talk",0]],"archetype":"long pour"}
+{"i":49,"layers":[["talk",0],["read",7],["read",1],["read",1],["read",2],["read",34],["read",15],["read",12],["edit",30],["edit",19],["read",13],["read",2]],"archetype":"sunrise"}
+{"i":50,"layers":[["talk",0],["talk",0],["read",55],["read",33],["run",7],["read",55],["edit",22],["read",26],["edit",15],["edit",11],["read",1],["edit",5],["read",4],["read",21],["edit",27],["edit",8],["run",1],["edit",2],["edit",20],["run",2],["read",5],["edit",6],["talk",0],["talk",0],["read",18],["talk",0],["edit",1],["edit",4],["edit",4],["talk",0]],"archetype":"black & tan"}
+{"i":51,"layers":[["read",4]],"archetype":"splash"}
+{"i":52,"layers":[["talk",0],["talk",0],["read",7],["edit",3],["run",30],["talk",0],["edit",31],["edit",25],["fail",6],["run",53],["run",46],["read",25],["read",1]],"archetype":"pousse-café"}
+{"i":53,"layers":[["talk",0],["read",82],["read",27],["read",21],["read",38],["read",5],["read",47],["read",64],["read",51],["edit",31],["read",27],["edit",2],["read",49],["edit",41],["edit",31],["read",15],["read",27],["read",10],["edit",21],["run",2],["edit",7],["edit",18],["edit",10],["edit",19],["read",3],["read",6],["talk",0],["fail",1],["talk",0],["run",2],["read",1]],"archetype":"long pour"}
+{"i":54,"layers":[["run",23],["fail",30],["edit",1],["fail",45],["talk",0],["talk",0],["run",65],["edit",1],["run",27],["run",79],["run",87],["run",69],["read",109],["read",31],["read",9],["read",10],["edit",13],["read",68],["edit",15],["edit",11]],"archetype":"murky"}
+{"i":55,"layers":[["fail",5],["talk",0],["read",27],["read",4],["fail",5],["read",19],["run",4],["read",24],["read",1]],"archetype":"murky"}
+{"i":56,"layers":[["talk",0],["read",38],["read",40],["read",28],["read",1],["edit",12],["edit",11],["read",20],["read",21],["edit",28],["read",22],["read",34],["edit",17],["read",8]],"archetype":"black & tan"}
+{"i":57,"layers":[["talk",0],["read",46],["read",20],["read",30],["edit",4],["edit",1],["read",1],["talk",0],["read",11],["edit",4],["edit",23],["edit",26],["edit",7],["edit",3],["edit",31],["edit",1],["edit",20],["read",20],["read",27],["edit",10],["edit",7],["edit",5]],"archetype":"sunrise"}
+{"i":58,"layers":[["talk",0],["read",33],["read",32],["talk",0],["read",45],["read",40],["read",13],["read",32],["run",13],["edit",7],["read",5],["edit",7],["edit",1],["edit",4],["edit",3]],"archetype":"sunrise"}
+{"i":59,"layers":[["read",3]],"archetype":"splash"}
+{"i":60,"layers":[["read",3],["read",7]],"archetype":"shooter"}
+{"i":61,"layers":[["talk",0],["talk",0],["read",28],["edit",15],["edit",35],["edit",16],["read",13],["edit",7]],"archetype":"black & tan"}
+{"i":62,"layers":[["read",3],["run",1]],"archetype":"splash"}
+{"i":63,"layers":[["talk",0]],"archetype":"neat"}
+{"i":64,"layers":[["talk",0],["talk",0],["edit",2],["read",31],["edit",42],["run",21],["edit",30],["edit",9],["read",8],["edit",7],["edit",2],["edit",18],["run",12],["run",15],["run",2],["read",1]],"archetype":"pousse-café"}
+{"i":65,"layers":[["read",35],["talk",0],["read",19],["read",24],["fail",17],["edit",38],["edit",39],["fail",33],["run",19],["run",13],["run",9],["edit",5],["talk",0],["read",26],["run",33],["fail",29],["read",14],["read",15],["read",29],["edit",9],["read",9],["read",35],["fail",12],["run",16],["read",11],["fail",12],["edit",4],["talk",0],["read",120],["edit",17],["read",17],["edit",6],["read",20],["edit",4],["read",8],["edit",2],["read",127],["read",26],["read",13],["read",24],["read",8],["read",37],["edit",18],["read",22],["edit",4],["edit",9],["edit",6],["read",87],["read",42],["run",56],["read",14],["edit",27],["edit",9],["read",62],["edit",50],["read",41],["read",23],["read",35],["read",36],["read",26],["edit",64],["edit",15],["read",18],["edit",12],["read",10]],"archetype":"long pour"}
+{"i":66,"layers":[["talk",0],["talk",0],["run",3],["read",2]],"archetype":"neat"}
+{"i":67,"layers":[["talk",0],["read",2],["read",41],["read",23],["edit",2],["read",3],["read",18],["edit",2],["read",2],["read",54],["fail",12],["edit",2]],"archetype":"murky"}
+{"i":68,"layers":[["talk",0],["read",2]],"archetype":"neat"}
+{"i":69,"layers":[["fail",6]],"archetype":"splash"}
+{"i":70,"layers":[["read",50],["read",86],["read",30],["edit",11],["edit",7],["read",1],["edit",1],["talk",0],["fail",5],["read",9],["read",1]],"archetype":"murky"}
+{"i":71,"layers":[["talk",0],["run",35],["fail",18],["run",26],["read",14],["read",15],["read",17],["edit",6]],"archetype":"murky"}
+{"i":72,"layers":[["read",6],["read",115],["fail",43],["run",47],["read",22],["edit",20],["edit",7],["read",1],["talk",0],["talk",0],["talk",0],["read",28],["read",24],["talk",0],["read",10],["read",13],["read",61],["run",20],["run",25],["read",4],["read",18],["read",4],["read",105],["read",7],["read",29],["read",30],["edit",31],["edit",12],["read",13],["read",37],["read",8],["read",83],["read",38],["read",15],["fail",10],["read",7],["read",1],["read",2],["read",22],["edit",14],["read",42],["read",12],["read",83],["edit",66],["read",31],["read",36],["run",41],["edit",38],["edit",20],["read",42],["edit",25],["read",31],["run",14],["run",1],["talk",0],["read",10],["read",5],["fail",3],["run",5],["edit",3]],"archetype":"long pour"}
+{"i":73,"layers":[["talk",0],["read",35],["read",2],["read",42],["edit",2],["read",10],["read",17],["read",23],["read",12],["edit",3],["edit",2],["edit",4]],"archetype":"sunrise"}
+{"i":74,"layers":[["talk",0],["talk",0],["talk",0],["read",27],["talk",0],["talk",0],["talk",0],["read",27],["edit",18],["edit",12],["fail",5],["talk",0],["edit",19],["edit",26],["read",51],["edit",7],["read",23],["read",24],["edit",33],["edit",16],["read",3],["edit",16],["edit",7],["read",7],["edit",21],["read",6],["read",17],["read",12],["read",19],["run",4],["read",21],["edit",8],["edit",15],["read",34],["read",3],["edit",16],["read",7],["run",8],["run",2],["run",5],["run",2],["run",2],["run",1],["read",16],["edit",7],["read",28],["read",9],["edit",17],["run",14],["edit",3],["read",16],["edit",12],["edit",14],["read",23],["run",5],["run",15],["read",21],["talk",0],["edit",48],["read",26],["edit",21],["read",4],["run",2],["run",4],["run",13],["edit",2],["run",1],["run",2],["run",1],["run",2],["read",16],["read",1],["read",17],["read",25],["run",3],["read",28],["read",8],["talk",0],["read",1],["read",50],["edit",23],["edit",47],["read",6],["read",19],["read",2],["talk",0],["read",7],["edit",13],["read",17],["read",31],["read",14],["edit",2],["talk",0],["read",28],["read",3],["edit",1],["edit",1],["edit",2],["read",1],["read",31],["edit",21],["run",6],["read",36],["read",23],["edit",27],["edit",25],["run",2],["run",3],["read",30],["read",8],["talk",0]],"archetype":"long pour"}
+{"i":75,"layers":[["talk",0],["read",54],["read",21],["read",11],["read",58],["read",21],["read",18],["read",10],["read",9],["run",5],["read",3],["edit",1],["edit",2]],"archetype":"sunrise"}
+{"i":76,"layers":[["talk",0],["read",19],["read",41],["edit",63],["read",63],["read",30],["read",25],["edit",55],["edit",10],["edit",2],["edit",3],["read",19],["edit",2],["read",4],["read",22],["edit",6],["run",5]],"archetype":"black & tan"}
+{"i":77,"layers":[["talk",0],["talk",0],["read",5],["read",1],["edit",1],["read",1],["talk",0],["read",24],["edit",6],["talk",0],["run",20],["edit",3],["read",12],["edit",14],["edit",10],["run",1],["read",32],["edit",13],["edit",13],["edit",9],["read",1],["read",34],["talk",0],["run",5],["read",21],["edit",17],["fail",14]],"archetype":"black & tan"}
+{"i":78,"layers":[["talk",0]],"archetype":"neat"}
+{"i":79,"layers":[["edit",34],["read",20],["read",21],["read",17],["read",35],["edit",13],["read",16],["read",8],["read",13],["edit",5],["read",36],["run",12],["read",8],["read",38],["edit",5],["read",20],["read",15],["read",28],["read",18],["run",17],["edit",10],["run",12],["run",3],["read",24],["read",23],["run",9],["read",23],["edit",8],["edit",2],["edit",26],["edit",39],["read",18],["read",9],["edit",4],["read",1],["talk",0],["edit",1],["read",19],["edit",7],["edit",6]],"archetype":"long pour"}
+{"i":80,"layers":[["read",7],["talk",0],["edit",2],["edit",1],["read",4],["read",28],["edit",20]],"archetype":"sunrise"}
+{"i":81,"layers":[["talk",0],["read",41],["edit",2]],"archetype":"shooter"}
+{"i":82,"layers":[["read",22],["read",85],["read",48],["read",51],["read",32],["fail",18],["read",8],["read",8],["read",11],["read",9],["read",5],["read",63],["edit",22],["read",20],["read",44],["read",17],["read",45],["read",20],["read",13],["read",1],["read",1],["read",1],["read",2],["read",29],["read",32],["edit",22],["run",5],["edit",3]],"archetype":"long pour"}
+{"i":83,"layers":[["read",43],["read",54],["read",46],["read",33],["run",41],["read",40],["read",44],["read",14],["edit",28],["read",20],["read",36],["read",26],["edit",29],["read",47],["read",18],["read",19],["read",16],["run",28],["read",22],["read",29],["read",36],["edit",23],["read",25],["read",19],["edit",1]],"archetype":"long pour"}
+{"i":84,"layers":[["talk",0]],"archetype":"neat"}
+{"i":85,"layers":[["talk",0],["read",110],["run",8],["run",1],["read",5],["read",1],["run",1],["run",7]],"archetype":"sunrise"}
+{"i":86,"layers":[["talk",0],["fail",5],["read",7]],"archetype":"shooter"}
+{"i":87,"layers":[["fail",4],["fail",7],["fail",8],["run",2],["run",6],["read",1]],"archetype":"murky"}
+{"i":88,"layers":[["edit",26],["read",19],["read",42],["run",22],["edit",8],["talk",0],["talk",0],["edit",2],["read",4],["edit",2],["talk",0],["edit",2],["talk",0],["read",9],["talk",0],["run",2],["talk",0],["talk",0],["read",3]],"archetype":"pousse-café"}
+{"i":89,"layers":[["read",1],["read",32],["read",18],["run",1],["edit",3],["edit",1],["talk",0],["talk",0],["edit",5],["read",1],["edit",4],["run",1],["talk",0],["edit",1],["talk",0],["run",4],["fail",7],["run",1],["edit",2],["edit",1],["edit",3],["talk",0],["edit",1],["read",5],["read",30],["read",5],["read",102],["edit",4],["edit",2],["read",1],["edit",1],["read",52],["read",19],["talk",0],["talk",0]],"archetype":"black & tan"}
+{"i":90,"layers":[["talk",0],["run",3],["read",34],["edit",25],["read",21],["edit",10],["read",1]],"archetype":"pousse-café"}
+{"i":91,"layers":[["read",9],["edit",2],["read",20],["edit",1],["read",10],["fail",15],["talk",0],["edit",4],["talk",0],["edit",4],["talk",0],["read",2]],"archetype":"murky"}
+{"i":92,"layers":[["talk",0],["talk",0],["read",60],["read",39],["edit",7],["read",3],["read",20],["edit",18],["edit",9],["edit",4],["read",75],["read",73],["read",12],["read",79],["read",45],["read",50],["edit",94],["read",32]],"archetype":"black & tan"}
+{"i":93,"layers":[["talk",0],["talk",0],["read",22],["edit",7],["read",17],["fail",13],["fail",5],["run",11],["edit",5],["edit",1],["read",27],["edit",12],["read",90],["read",19],["edit",72],["read",40],["read",27],["edit",18],["read",7],["read",24],["edit",16],["read",17],["edit",10],["edit",7],["edit",4],["edit",1],["edit",7],["read",11],["talk",0],["edit",1],["read",17],["read",15],["talk",0],["read",15],["edit",4],["read",26],["read",10],["read",12],["read",59],["read",23],["edit",10],["read",26],["fail",10],["edit",3],["edit",2],["talk",0],["read",14],["edit",19],["edit",2],["talk",0],["talk",0],["talk",0],["talk",0],["edit",1],["read",17],["run",3],["talk",0],["talk",0],["read",19],["edit",3],["read",16],["edit",3],["edit",11],["read",16],["edit",1]],"archetype":"long pour"}
+{"i":94,"layers":[["read",47],["edit",54],["read",1],["talk",0],["talk",0],["read",91],["read",46],["edit",15],["fail",3],["talk",0],["talk",0],["read",102],["edit",69],["read",13],["read",21],["read",4],["talk",0],["talk",0],["edit",2],["talk",0],["read",45],["read",62],["read",45],["edit",1],["talk",0],["talk",0],["read",9],["edit",28],["edit",27],["edit",3],["read",31],["read",25],["read",45],["read",34],["edit",18],["fail",5],["read",12],["read",26],["edit",11],["edit",9],["run",5],["edit",21],["read",11],["edit",9],["talk",0],["edit",7],["read",13],["read",29],["read",79],["read",26],["read",8],["edit",5],["edit",2],["talk",0],["talk",0]],"archetype":"long pour"}
+{"i":95,"layers":[["read",3]],"archetype":"splash"}
+{"i":96,"layers":[["talk",0],["read",3],["read",12],["talk",0],["talk",0],["talk",0],["read",1],["talk",0],["talk",0],["talk",0],["talk",0],["talk",0],["talk",0],["talk",0],["talk",0],["talk",0],["talk",0],["talk",0],["read",5],["edit",8],["edit",3],["talk",0],["talk",0],["talk",0],["talk",0],["talk",0],["talk",0],["talk",0],["talk",0],["talk",0],["talk",0],["talk",0],["edit",4],["talk",0],["talk",0],["talk",0],["talk",0],["talk",0],["talk",0],["read",15],["read",5],["talk",0],["talk",0]],"archetype":"neat"}
+{"i":97,"layers":[["read",7],["edit",1],["read",5],["read",10],["edit",1],["read",1],["edit",9]],"archetype":"sunrise"}
+{"i":98,"layers":[["read",5],["edit",2],["talk",0],["edit",1],["talk",0],["read",1],["talk",0],["talk",0],["talk",0],["read",10],["talk",0]],"archetype":"black & tan"}
+{"i":99,"layers":[["read",32],["read",8],["talk",0],["read",16],["edit",5],["read",7],["read",3],["run",1],["talk",0],["talk",0],["read",3],["run",2],["talk",0],["read",9],["read",3],["talk",0],["talk",0],["talk",0],["talk",0]],"archetype":"highball"}
+{"i":100,"layers":[["talk",0],["read",6],["edit",2],["talk",0],["talk",0],["talk",0]],"archetype":"neat"}
+{"i":101,"layers":[["read",4],["talk",0],["talk",0],["talk",0],["talk",0],["talk",0],["talk",0],["talk",0],["talk",0],["talk",0]],"archetype":"neat"}
+{"i":102,"layers":[["read",73],["edit",6],["read",6],["read",76],["edit",12],["edit",19],["edit",2],["read",21],["read",27],["read",29],["read",43],["read",30],["read",16],["talk",0],["talk",0],["talk",0],["talk",0],["talk",0],["read",17],["fail",2],["talk",0],["edit",29],["edit",2],["edit",2],["edit",1],["edit",15],["edit",1],["edit",6],["edit",16],["talk",0],["edit",5],["read",1],["talk",0],["talk",0],["edit",2],["read",19],["edit",4],["talk",0],["edit",2],["talk",0]],"archetype":"long pour"}
+{"i":103,"layers":[["read",5],["read",1],["edit",25],["read",11],["edit",1]],"archetype":"sunrise"}
+{"i":104,"layers":[["talk",0],["edit",35],["edit",4],["talk",0],["read",29],["edit",8],["edit",17],["read",1],["read",3],["run",5],["edit",11],["edit",28],["read",23],["read",37],["read",39],["read",18],["read",1],["read",8],["edit",3]],"archetype":"black & tan"}
+{"i":105,"layers":[["talk",0]],"archetype":"neat"}
+{"i":106,"layers":[["talk",0]],"archetype":"neat"}
+{"i":107,"layers":[["talk",0],["read",2],["read",1],["read",51],["fail",25],["talk",0],["edit",5]],"archetype":"murky"}
+{"i":108,"layers":[["edit",5]],"archetype":"splash"}
+{"i":109,"layers":[["read",6]],"archetype":"splash"}
+{"i":110,"layers":[["read",5],["edit",6],["run",5],["run",2],["edit",5],["read",12],["read",7],["edit",8],["edit",1],["run",2],["talk",0],["run",2],["edit",7],["run",2],["edit",7],["run",2],["edit",1],["run",3],["run",2],["edit",2],["run",1],["run",2],["run",1],["run",1],["run",2],["read",5],["read",1],["read",2],["fail",11],["read",17],["edit",7],["edit",8],["edit",2],["edit",3],["run",3],["read",17],["edit",4],["run",2],["run",3],["run",2],["run",1],["run",4],["read",4],["talk",0],["read",3],["talk",0],["talk",0],["edit",5]],"archetype":"long pour"}
+{"i":111,"layers":[["read",10],["run",2],["read",46],["edit",18],["read",20],["edit",20],["read",38],["read",26],["read",21],["edit",14],["talk",0],["read",1],["read",1],["talk",0],["read",38],["edit",3],["read",12],["edit",4],["talk",0],["read",1],["fail",1],["talk",0]],"archetype":"black & tan"}
+{"i":112,"layers":[["run",4],["read",22],["edit",2]],"archetype":"shooter"}
+{"i":113,"layers":[["talk",0],["edit",22],["edit",19],["read",11],["read",8],["edit",30]],"archetype":"black & tan"}
+{"i":114,"layers":[["talk",0],["read",4],["talk",0],["talk",0],["talk",0],["talk",0],["talk",0],["talk",0],["edit",4]],"archetype":"neat"}
+{"i":115,"layers":[["read",3],["edit",24],["read",20]],"archetype":"black & tan"}
+{"i":116,"layers":[["talk",0],["talk",0],["run",12],["read",4],["edit",2],["talk",0],["read",19],["talk",0],["talk",0],["read",79],["edit",6],["talk",0],["talk",0],["edit",2],["read",53],["edit",30],["edit",12]],"archetype":"black & tan"}
+{"i":117,"layers":[["edit",5],["edit",22],["read",11]],"archetype":"black & tan"}
+{"i":118,"layers":[["fail",3]],"archetype":"splash"}
+{"i":119,"layers":[["read",4],["edit",26],["read",12]],"archetype":"black & tan"}
+{"i":120,"layers":[["talk",0],["read",4],["edit",29],["read",14]],"archetype":"black & tan"}
+{"i":121,"layers":[["talk",0],["talk",0],["read",4],["read",27],["read",42],["run",12],["talk",0],["talk",0],["edit",7],["read",1],["read",2],["read",2],["talk",0],["talk",0],["edit",15],["talk",0],["read",44],["edit",8],["read",20],["edit",18],["edit",23],["edit",13],["edit",6],["edit",4],["edit",2],["talk",0],["edit",9],["talk",0],["talk",0],["talk",0],["fail",10],["edit",2],["edit",16],["run",3],["edit",8],["talk",0],["edit",6],["talk",0],["run",8],["edit",7],["run",2],["run",10],["read",5],["read",1],["edit",8],["read",1],["run",9],["edit",5],["edit",3],["run",2],["talk",0],["edit",10],["read",4],["read",15],["run",49],["edit",16],["talk",0],["edit",9],["read",20],["read",14],["read",25],["read",3],["edit",5],["talk",0],["read",1]],"archetype":"long pour"}
+{"i":122,"layers":[["read",4]],"archetype":"splash"}
+{"i":123,"layers":[["edit",3],["edit",24],["read",13]],"archetype":"shooter"}
+{"i":124,"layers":[["talk",0]],"archetype":"neat"}
+{"i":125,"layers":[["edit",21],["read",22],["talk",0]],"archetype":"black & tan"}
+{"i":126,"layers":[["read",3],["edit",18],["read",14]],"archetype":"shooter"}
+{"i":127,"layers":[["read",3],["edit",22],["read",12]],"archetype":"shooter"}
+{"i":128,"layers":[["talk",0],["edit",2]],"archetype":"neat"}
+{"i":129,"layers":[["read",1],["talk",0],["talk",0]],"archetype":"neat"}
+{"i":130,"layers":[["edit",27],["read",20],["run",1]],"archetype":"pousse-café"}
+{"i":131,"layers":[["fail",26],["read",6],["fail",3],["talk",0],["fail",4]],"archetype":"murky"}
+{"i":132,"layers":[["read",4]],"archetype":"splash"}
+{"i":133,"layers":[["talk",0],["read",24],["edit",24],["fail",26],["read",9],["read",14],["run",15]],"archetype":"murky"}
+{"i":134,"layers":[["read",2],["read",1],["run",5],["talk",0],["run",5],["read",34],["read",26],["read",36],["read",23],["run",6],["fail",5],["run",1],["edit",2],["run",2],["read",4],["read",3],["talk",0]],"archetype":"black & tan"}
+{"i":135,"layers":[["talk",0],["talk",0],["read",16],["fail",5],["talk",0],["edit",7],["edit",2],["run",26],["read",14],["talk",0],["read",25],["run",13],["fail",20],["talk",0],["talk",0],["talk",0],["talk",0],["read",59],["run",22],["read",28],["edit",13],["edit",9],["talk",0],["fail",8],["fail",21],["edit",8],["edit",1],["fail",19],["read",44],["fail",17],["fail",13],["run",42],["read",19]],"archetype":"murky"}
+{"i":136,"layers":[["run",2]],"archetype":"splash"}
+{"i":137,"layers":[["talk",0],["read",1],["talk",0],["read",165],["read",33]],"archetype":"highball"}
+{"i":138,"layers":[["talk",0],["run",2],["edit",1]],"archetype":"shooter"}
+{"i":139,"layers":[["talk",0],["fail",2],["read",3],["read",123],["fail",22],["edit",14],["edit",2]],"archetype":"murky"}
+{"i":140,"layers":[["read",3]],"archetype":"splash"}
+{"i":141,"layers":[["talk",0]],"archetype":"neat"}
+{"i":142,"layers":[["fail",13],["edit",9],["fail",3],["fail",1],["edit",1],["talk",0],["run",1],["edit",5],["run",3],["run",11],["edit",2],["fail",2],["talk",0],["run",1]],"archetype":"murky"}
+{"i":143,"layers":[["talk",0],["fail",5]],"archetype":"shooter"}
+{"i":144,"layers":[["edit",6],["talk",0],["talk",0],["talk",0],["read",10],["talk",0],["talk",0],["talk",0],["talk",0],["talk",0],["talk",0],["run",7],["talk",0],["talk",0],["talk",0],["talk",0],["talk",0],["talk",0],["edit",1],["talk",0],["talk",0]],"archetype":"neat"}
+{"i":145,"layers":[["read",16],["edit",2],["read",3],["run",1],["talk",0]],"archetype":"sunrise"}
+{"i":146,"layers":[["read",1]],"archetype":"splash"}
+{"i":147,"layers":[["run",9],["read",2],["run",8],["read",1]],"archetype":"shooter"}
+{"i":148,"layers":[["talk",0],["run",13],["read",11]],"archetype":"shooter"}
+{"i":149,"layers":[["run",7],["fail",3],["fail",1],["talk",0],["run",3],["edit",2],["edit",1],["edit",2],["talk",0],["edit",1],["run",1],["edit",2],["run",2],["edit",1],["edit",5],["talk",0],["run",1],["talk",0],["edit",1],["run",2],["edit",2],["talk",0],["talk",0]],"archetype":"murky"}
+{"i":150,"layers":[["read",2],["edit",2],["read",6],["edit",3],["talk",0],["fail",1]],"archetype":"murky"}
+{"i":151,"layers":[["talk",0],["fail",22],["edit",8]],"archetype":"shooter"}
+{"i":152,"layers":[["read",4]],"archetype":"splash"}
+{"i":153,"layers":[["talk",0],["read",7],["run",110],["read",54],["edit",10],["run",50],["edit",27],["edit",9],["talk",0],["edit",57],["edit",6],["read",72],["read",87],["run",34],["edit",1],["edit",19],["edit",9],["talk",0],["read",9],["read",1],["read",13],["edit",13],["talk",0],["read",30],["read",11],["edit",2],["edit",35],["read",6],["edit",20],["run",11],["edit",6],["talk",0],["read",36],["edit",15],["talk",0],["read",54],["read",20],["edit",4],["read",52],["run",34],["edit",23],["edit",20],["edit",17],["edit",26],["read",25],["edit",24],["edit",1],["read",35],["edit",9],["edit",2]],"archetype":"long pour"}
+{"i":154,"layers":[["read",55],["read",60],["read",54],["read",17],["read",13],["fail",6],["read",14],["read",45],["fail",15],["read",10],["read",81]],"archetype":"murky"}
+{"i":155,"layers":[["read",27],["fail",2],["run",25],["edit",11],["edit",29],["read",27],["run",26],["read",16]],"archetype":"pousse-café"}
+{"i":156,"layers":[["run",18],["run",123],["run",51],["read",109],["edit",15],["read",30],["run",5]],"archetype":"black & tan"}
+{"i":157,"layers":[["read",32],["edit",14],["read",74],["read",37],["read",1],["talk",0],["read",3],["fail",4],["run",11],["read",32],["read",12],["run",4],["read",9],["read",23],["read",1],["talk",0],["talk",0],["read",3],["talk",0],["read",3],["talk",0],["read",16],["talk",0]],"archetype":"highball"}
+{"i":158,"layers":[["read",14]],"archetype":"splash"}
+{"i":159,"layers":[["edit",26]],"archetype":"shooter"}
+{"i":160,"layers":[["talk",0],["read",83],["read",53],["edit",3],["read",76],["read",18],["read",26],["talk",0],["read",35]],"archetype":"highball"}
+{"i":161,"layers":[["read",3]],"archetype":"splash"}
+{"i":162,"layers":[["read",3],["read",4],["read",1],["edit",1],["edit",3],["edit",3],["read",1],["read",6],["edit",2],["edit",3],["edit",3],["edit",6],["edit",2],["edit",2],["read",1]],"archetype":"sunrise"}
+{"i":163,"layers":[["talk",0]],"archetype":"neat"}
+{"i":164,"layers":[["read",14],["read",37],["read",58],["run",7],["edit",3]],"archetype":"sunrise"}
+{"i":165,"layers":[["talk",0],["read",2],["talk",0],["talk",0],["talk",0],["edit",6]],"archetype":"neat"}
+{"i":166,"layers":[["talk",0],["read",5],["read",3],["talk",0],["talk",0],["read",2],["read",1]],"archetype":"highball"}
+{"i":167,"layers":[["talk",0]],"archetype":"neat"}
+{"i":168,"layers":[["read",3],["read",6],["talk",0],["read",39],["read",15],["read",45],["read",32],["read",25],["run",10],["read",29],["read",11],["read",8],["talk",0],["read",5],["read",10],["talk",0],["talk",0],["talk",0],["run",2],["read",2],["talk",0],["run",1],["read",6],["read",11],["read",38],["edit",12],["read",5],["read",2],["edit",2],["edit",2],["edit",1],["read",14],["talk",0],["read",22],["read",2],["talk",0],["read",52],["edit",3]],"archetype":"long pour"}
+{"i":169,"layers":[["talk",0],["read",62],["read",33],["read",49],["edit",16],["read",35],["edit",3],["read",29],["edit",13],["run",10],["read",21],["run",22],["edit",7],["talk",0],["read",11],["read",4],["talk",0],["read",17],["edit",37],["edit",22],["edit",10],["talk",0],["read",21],["run",28],["edit",17],["run",26],["run",29],["run",17],["edit",1],["run",3],["run",15],["edit",7],["run",17],["run",22],["edit",8]],"archetype":"long pour"}
+{"i":170,"layers":[["edit",3],["read",23],["read",38],["talk",0],["read",40],["edit",7],["edit",2],["read",18],["edit",37]],"archetype":"sunrise"}
+{"i":171,"layers":[["talk",0],["read",10]],"archetype":"shooter"}
+{"i":172,"layers":[["talk",0],["read",81],["read",5],["read",1],["run",73],["run",27],["edit",1]],"archetype":"sunrise"}
+{"i":173,"layers":[["talk",0],["edit",10],["edit",1],["edit",2]],"archetype":"shooter"}
+{"i":174,"layers":[["fail",4]],"archetype":"splash"}
+{"i":175,"layers":[["talk",0],["read",22],["edit",25],["read",14],["fail",1],["read",40],["read",45],["read",26],["edit",19],["read",18],["read",8],["edit",5],["edit",4],["fail",5],["talk",0],["talk",0],["read",45],["read",8],["edit",6],["read",22],["read",24],["edit",16],["edit",1]],"archetype":"black & tan"}
+{"i":176,"layers":[["read",3],["run",4],["talk",0],["talk",0],["read",16],["read",24],["talk",0],["run",43],["read",27],["read",27],["fail",15],["run",16],["talk",0],["talk",0],["talk",0],["talk",0],["talk",0],["run",59],["read",68],["edit",33],["run",19],["run",33],["read",39],["read",9],["talk",0],["talk",0],["edit",2],["talk",0],["edit",61],["edit",28],["read",14],["edit",11],["run",8],["edit",4],["talk",0],["read",66],["read",41],["edit",12],["run",3],["read",1],["read",14],["read",36],["run",2],["read",69],["read",39],["read",35],["read",20],["run",1],["talk",0],["talk",0],["edit",8]],"archetype":"long pour"}
+{"i":177,"layers":[["read",7]],"archetype":"splash"}
+{"i":178,"layers":[["read",26],["edit",5],["read",28],["edit",31],["run",53],["run",2]],"archetype":"sunrise"}
+{"i":179,"layers":[["talk",0],["read",11],["edit",4]],"archetype":"shooter"}
+{"i":180,"layers":[["talk",0],["read",51],["fail",5]],"archetype":"shooter"}
+{"i":181,"layers":[["talk",0],["read",4],["read",1],["talk",0],["talk",0]],"archetype":"neat"}
+{"i":182,"layers":[["read",2]],"archetype":"splash"}
+{"i":183,"layers":[["read",14]],"archetype":"splash"}
+{"i":184,"layers":[["run",2],["edit",5],["read",3],["talk",0],["read",1],["run",20],["edit",5]],"archetype":"pousse-café"}
+{"i":185,"layers":[["read",31],["edit",24],["edit",32],["edit",15],["edit",16],["edit",6],["read",1],["talk",0]],"archetype":"sunrise"}
+{"i":186,"layers":[["read",6],["read",1],["read",28],["edit",6],["read",3],["edit",1],["talk",0],["talk",0],["edit",4],["talk",0],["talk",0],["talk",0]],"archetype":"sunrise"}
+{"i":187,"layers":[["read",134],["read",52]],"archetype":"shooter"}
+{"i":188,"layers":[["read",57],["fail",4],["edit",39],["read",27],["read",52],["read",58],["edit",8],["read",15],["read",48],["read",36],["read",18]],"archetype":"highball"}
+{"i":189,"layers":[["talk",0],["read",44],["edit",10],["read",10],["read",18],["read",5],["edit",3],["read",10],["read",20],["edit",5],["run",2],["edit",37],["run",1]],"archetype":"sunrise"}
+{"i":190,"layers":[["read",15]],"archetype":"splash"}
+{"i":191,"layers":[["talk",0],["fail",12]],"archetype":"shooter"}
+{"i":192,"layers":[["read",7]],"archetype":"splash"}
+{"i":193,"layers":[["run",2],["read",9],["read",1],["edit",4],["read",5],["read",9],["read",21],["edit",2],["edit",1],["talk",0],["run",2],["talk",0],["talk",0],["talk",0],["talk",0],["talk",0],["read",1],["read",1],["talk",0],["talk",0],["talk",0],["read",1],["talk",0]],"archetype":"black & tan"}
+{"i":194,"layers":[["fail",7],["edit",1],["edit",2],["fail",7],["run",1],["read",1],["run",2],["edit",2],["edit",3],["edit",3]],"archetype":"murky"}
+{"i":195,"layers":[["read",5],["talk",0],["fail",3],["talk",0],["talk",0],["read",1],["run",1],["talk",0],["talk",0],["read",31],["read",20],["read",1],["talk",0],["talk",0],["read",1],["talk",0],["read",65],["edit",10],["read",6]],"archetype":"highball"}
+{"i":196,"layers":[["read",80],["edit",6]],"archetype":"shooter"}
+{"i":197,"layers":[["talk",0],["read",12]],"archetype":"shooter"}
+{"i":198,"layers":[["talk",0],["talk",0]],"archetype":"neat"}
+{"i":199,"layers":[["talk",0],["read",50],["run",8]],"archetype":"shooter"}
+{"i":200,"layers":[["talk",0]],"archetype":"neat"}
+{"i":201,"layers":[["read",27]],"archetype":"shooter"}
+{"i":202,"layers":[["read",37],["read",29],["edit",20],["edit",23],["read",19],["read",17],["read",19],["run",8],["read",24],["run",13],["read",1],["edit",1],["talk",0],["run",2],["read",16],["edit",12],["edit",1],["fail",9],["talk",0],["read",40],["read",2],["talk",0],["fail",28],["edit",13],["read",26],["edit",1],["read",51],["read",27],["read",24],["read",1],["read",9],["read",44],["read",28],["read",11],["read",18],["read",7],["talk",0],["talk",0]],"archetype":"long pour"}
+{"i":203,"layers":[["fail",6],["talk",0],["read",43],["fail",5],["read",73],["edit",1],["talk",0],["talk",0],["talk",0],["run",7],["read",43],["edit",9],["talk",0],["talk",0],["talk",0],["talk",0],["talk",0],["read",23],["fail",15],["edit",1]],"archetype":"murky"}
+{"i":204,"layers":[["read",216],["edit",107],["run",17]],"archetype":"sunrise"}
+{"i":205,"layers":[["edit",4],["read",143],["edit",50],["edit",19],["talk",0],["talk",0],["talk",0],["read",5],["read",9]],"archetype":"black & tan"}
+{"i":206,"layers":[["talk",0],["read",44],["read",37],["read",3],["read",109],["read",27],["read",1],["read",30],["read",22],["read",9]],"archetype":"highball"}
+{"i":207,"layers":[["talk",0],["fail",12],["read",27],["edit",22],["edit",6],["edit",2]],"archetype":"murky"}
+{"i":208,"layers":[["talk",0],["read",5],["talk",0],["read",49],["read",48],["edit",2],["read",1],["talk",0],["edit",1],["read",1],["edit",3],["read",23],["edit",6],["read",20],["edit",4],["read",38],["edit",4],["read",44],["edit",7],["edit",3]],"archetype":"sunrise"}
+{"i":209,"layers":[["talk",0],["fail",5],["read",2],["talk",0],["talk",0]],"archetype":"neat"}
+{"i":210,"layers":[["read",8]],"archetype":"splash"}
+{"i":211,"layers":[["read",7],["read",13],["read",12],["read",102],["read",20],["edit",33],["read",23],["read",16],["read",91],["read",32],["read",21],["fail",17],["read",35],["read",26],["edit",4]],"archetype":"highball"}
+{"i":212,"layers":[["talk",0],["run",8]],"archetype":"shooter"}
+{"i":213,"layers":[["talk",0],["read",30],["edit",7]],"archetype":"shooter"}
+{"i":214,"layers":[["read",4],["run",1]],"archetype":"shooter"}
+{"i":215,"layers":[["read",39],["run",26],["read",32],["read",30],["read",43],["run",22],["run",31],["edit",56],["run",27],["read",33],["read",38],["read",20],["read",8],["edit",2],["read",6],["edit",33],["edit",7],["read",22],["edit",12],["edit",3],["read",20],["read",63],["read",36],["read",37],["run",15],["run",16],["edit",29],["edit",19],["edit",30],["edit",6],["fail",9],["run",17],["edit",7],["read",38],["read",19],["run",7],["run",5],["run",12],["edit",9],["edit",12],["edit",5],["edit",4],["edit",18],["read",16],["talk",0],["edit",2]],"archetype":"long pour"}
+{"i":216,"layers":[["read",20],["read",20],["run",6],["read",46],["fail",6],["read",15],["read",3],["edit",20],["read",16],["read",34],["read",11],["read",131],["edit",37],["read",10],["read",55],["read",108],["edit",32],["read",16],["edit",2]],"archetype":"black & tan"}
+{"i":217,"layers":[["read",105],["fail",9],["read",33],["read",24],["read",23],["read",50],["read",30],["run",22],["edit",6],["read",50],["read",24],["read",38],["talk",0],["fail",14],["run",13],["talk",0],["fail",13],["fail",10],["edit",13],["read",1],["read",1],["talk",0],["talk",0],["read",1]],"archetype":"murky"}
+{"i":218,"layers":[["read",7],["read",3],["talk",0]],"archetype":"shooter"}
+{"i":219,"layers":[["talk",0],["talk",0],["fail",71],["fail",52],["read",25],["fail",21],["fail",12],["read",118],["read",35],["read",24],["talk",0],["talk",0],["read",30],["read",9],["fail",22],["run",11],["read",4],["read",26],["run",10]],"archetype":"murky"}
+{"i":220,"layers":[["talk",0],["fail",6]],"archetype":"shooter"}
+{"i":221,"layers":[["read",12],["talk",0],["read",1]],"archetype":"shooter"}
+{"i":222,"layers":[["talk",0],["read",60],["run",31],["read",65],["read",43],["read",43],["read",21],["edit",1],["read",25],["read",26],["read",23],["read",16]],"archetype":"highball"}
+{"i":223,"layers":[["read",31],["talk",0],["talk",0],["read",3],["read",1],["read",9],["edit",16],["talk",0],["talk",0],["talk",0],["edit",1],["talk",0],["talk",0],["talk",0],["talk",0],["talk",0],["talk",0],["read",1]],"archetype":"sunrise"}
+{"i":224,"layers":[["run",6],["read",2],["talk",0],["read",17],["read",4],["edit",2],["read",4],["talk",0],["edit",1]],"archetype":"pousse-café"}
+{"i":225,"layers":[["talk",0]],"archetype":"neat"}
+{"i":226,"layers":[["talk",0],["talk",0],["read",7],["read",1],["talk",0],["talk",0],["talk",0],["read",71],["edit",54],["edit",7],["talk",0],["talk",0],["edit",2]],"archetype":"sunrise"}
+{"i":227,"layers":[["talk",0],["read",9],["read",5]],"archetype":"shooter"}
+{"i":228,"layers":[["read",4],["read",50],["read",29],["edit",22],["edit",39],["read",28],["read",13],["edit",28],["edit",30],["fail",61],["edit",30],["read",2],["fail",12],["read",63],["read",90],["read",69],["run",78],["read",88],["run",32],["edit",68],["run",48],["edit",35],["edit",45],["edit",60],["run",28],["run",33],["read",27],["read",58],["edit",42],["read",5],["fail",3],["run",69],["read",69],["run",53],["run",57],["read",66],["read",53],["run",17],["run",2],["fail",5],["edit",35],["edit",32],["edit",26],["edit",35],["edit",40],["run",52],["fail",12],["talk",0],["read",40],["fail",47],["edit",63],["edit",54],["run",83],["read",8],["read",69],["read",94],["fail",57],["run",74],["read",7],["read",38],["read",68],["run",86],["run",64],["read",69],["run",49],["read",18],["run",2],["read",3]],"archetype":"long pour"}
+{"i":229,"layers":[["talk",0],["talk",0],["read",17],["read",1],["edit",32],["read",55],["read",34],["edit",2],["read",56],["edit",34],["edit",26],["read",3],["read",5],["edit",3]],"archetype":"black & tan"}
+{"i":230,"layers":[["read",30],["edit",18],["edit",4],["read",1],["read",40],["read",13],["read",31],["edit",16],["read",31],["read",39],["run",30],["run",12],["edit",1],["read",29],["talk",0],["run",19],["edit",1]],"archetype":"pousse-café"}

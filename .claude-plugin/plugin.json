@@ -1,0 +1,8 @@
+{
+  "name": "layered-pour",
+  "version": "0.1.0",
+  "description": "Every session pours a glass: one layer per stretch of work. Finished glasses go on a shelf.",
+  "author": { "name": "Brandin Canfield" },
+  "license": "MIT",
+  "engines": { "claude-code": ">=2.1.334" }
+}

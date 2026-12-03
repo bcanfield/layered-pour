@@ -1,0 +1,23 @@
+{"t":"typed","text":"clean up the build dir","at":0}
+{"t":"tool","tool":"Bash","input":{},"outcome":{"deny":"Not allowed by policy"},"at":3000}
+{"t":"tool","tool":"Bash","input":{"command":"rm -rf build"},"outcome":{"isError":true,"text":"The user doesn't want to proceed with this tool use."},"at":5000}
+{"t":"typed","text":"ok just list it","at":25000}
+{"t":"tool","tool":"Bash","input":{"command":"ls build"},"outcome":{"result":{}},"at":28000}
+{"t":"tool","tool":"Bash","input":{"command":"grep -r TODO build"},"outcome":{"result":{},"returnCodeInterpretation":"No matches found"},"at":30000}
+{"t":"typed","text":"/pour","at":40000}
+{"t":"typed","text":"/shelf all","at":50000}
+{"t":"tool","tool":"Bash","input":{"command":"du -sh build"},"outcome":{"result":{}},"at":52000}
+{"t":"typed","text":"what do you think about the naming","at":82000}
+{"t":"typed","text":"and the folder layout?","at":142000}
+{"t":"tool","tool":"TodoWrite","input":{},"outcome":{"result":{}},"at":145000}
+{"t":"tool","tool":"AskUserQuestion","input":{},"outcome":{"result":{}},"at":146000}
+{"t":"typed","text":"/review","at":206000}
+{"t":"tool","tool":"mcp__browser__click","input":{},"outcome":{"result":{}},"at":209000}
+{"t":"tool","tool":"mcp__browser__take_screenshot","input":{},"outcome":{"result":{}},"at":212000}
+{"t":"tool","tool":"Bash","input":{"command":"make"},"outcome":{"isError":true,"text":"Exit code 1\n"},"at":215000}
+{"t":"tool","tool":"Bash","input":{"command":"make"},"outcome":{"isError":true,"text":"Exit code 1\n"},"at":218000}
+{"t":"tool","tool":"Bash","input":{},"outcome":{"deny":"Not allowed by policy"},"at":219000}
+{"t":"tool","tool":"Bash","input":{"command":"make"},"outcome":{"isError":true,"text":"Exit code 1\n"},"at":222000}
+{"t":"tool","tool":"Bash","input":{"command":"make"},"outcome":{"result":{}},"at":225000}
+{"t":"tool","tool":"Read","input":{},"outcome":{"result":{}},"at":585000}
+{"t":"seal","at":590000}

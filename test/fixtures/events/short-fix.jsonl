@@ -1,0 +1,18 @@
+{"t":"typed","text":"why does the parser drop the last line","at":0}
+{"t":"tool","tool":"Read","input":{},"outcome":{"result":{}},"at":4000}
+{"t":"tool","tool":"Grep","input":{},"outcome":{"result":{}},"at":8000}
+{"t":"tool","tool":"Read","input":{},"outcome":{"result":{}},"at":12000}
+{"t":"tool","tool":"Grep","input":{},"outcome":{"result":{}},"at":16000}
+{"t":"tool","tool":"Read","input":{},"outcome":{"result":{}},"at":20000}
+{"t":"tool","tool":"Bash","input":{"command":"cd pkg && git log --oneline -5"},"outcome":{"result":{}},"at":23000}
+{"t":"typed","text":"fix it","at":63000}
+{"t":"tool","tool":"Edit","input":{},"outcome":{"result":{}},"at":68000}
+{"t":"tool","tool":"Edit","input":{},"outcome":{"result":{}},"at":73000}
+{"t":"tool","tool":"Bash","input":{"command":"pnpm test"},"outcome":{"isError":true,"text":"Exit code 1\n"},"at":81000}
+{"t":"tool","tool":"Edit","input":{},"outcome":{"result":{}},"at":86000}
+{"t":"tool","tool":"Bash","input":{"command":"pnpm test"},"outcome":{"result":{}},"at":94000}
+{"t":"typed","text":"thanks","at":124000}
+{"t":"typed","text":"commit it","at":144000}
+{"t":"tool","tool":"Bash","input":{"command":"git add -A"},"outcome":{"result":{}},"at":147000}
+{"t":"tool","tool":"Bash","input":{"command":"git commit -m fix"},"outcome":{"result":{}},"at":149000}
+{"t":"seal","at":179000}

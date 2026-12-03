@@ -1,0 +1,13 @@
+{
+  "name": "layered-pour",
+  "description": "Layered Pour: every Claude Code session pours a glass.",
+  "owner": {
+    "name": "Brandin Canfield"
+  },
+  "plugins": [
+    {
+      "name": "layered-pour",
+      "source": "./"
+    }
+  ]
+}
